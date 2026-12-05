@@ -23,4 +23,8 @@ You do not need a key. 30-day trial key: [sales@zyvor.dev](mailto:sales@zyvor.de
 
 ## Uninstall
 
-Quit ClipSense and delete it from Applications. The encrypted history is `~/Library/Application Support/ClipSense/history.bin`; the key is the Keychain item `dev.zyvor.clipsense.history-key`. Delete both to erase everything.
+Quit ClipSense and delete it from Applications. Deleting the app leaves your data in place. To erase everything, also delete:
+
+- `~/Library/Application Support/ClipSense/` (the encrypted history is `history.bin`; a licence key may be stored here too)
+- `~/Library/Preferences/dev.zyvor.clipsense.plist` (settings)
+- the Keychain item `dev.zyvor.clipsense.history-key` (the history key), and `dev.zyvor.clipsense.licence` if you entered a licence key
