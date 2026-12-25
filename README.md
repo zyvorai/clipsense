@@ -9,6 +9,8 @@
 
 </div>
 
+**Copy something messy or sensitive; paste something clean.**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/ux/native-history-json-dark.png">
   <img alt="The ClipSense History window with a JSON clip pretty-printed. Invented sample data." src="docs/ux/native-history-json-light.png" width="840">
@@ -30,14 +32,54 @@ For a 30-day trial key, write to [sales@zyvor.dev](mailto:sales@zyvor.dev?subjec
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **Recognition** | Stack traces, JSON, kubeconfigs, secrets and JWTs, plus tracking links, Base64, Unix timestamps, terminal colour codes, CSV/TSV tables, e-mail and IP addresses, percent-encoded text and colour values. |
-| **Actions** | Redact, pretty-print or minify, decode JWT, Base64 and %XX, clean tracking links, convert times and colours, strip terminal colours, turn CSV into a Markdown table, mask e-mails and IPs, open a kubeconfig context in Terminal on a private copy. |
-| **Undo** | Restores the original clip, and History keeps it too. |
-| **Concealed clips** | Clips marked concealed by password managers are skipped, never read. |
-| **Encrypted history** | AES-256-GCM with the key only in your Keychain. Secret-bearing clips are not written to disk by default. |
-| **Checkable privacy** | `codesign -d --entitlements - /Applications/ClipSense.app` shows no entitlements, so no network client. The app is not sandboxed. [Privacy](docs/PRIVACY.md) |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Recognition**
+
+Stack traces, JSON, kubeconfigs, secrets and JWTs, plus tracking links, Base64, Unix timestamps, terminal colour codes, CSV/TSV tables, e-mail and IP addresses, percent-encoded text and colour values.
+
+</td>
+<td width="33%" valign="top">
+
+**Actions**
+
+Redact, pretty-print or minify, decode JWT, Base64 and %XX, clean tracking links, convert times and colours, strip terminal colours, turn CSV into a Markdown table, mask e-mails and IPs, open a kubeconfig context in Terminal on a private copy.
+
+</td>
+<td width="33%" valign="top">
+
+**Undo**
+
+Restores the original clip, and History keeps it too.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Concealed clips**
+
+Clips marked concealed by password managers are skipped, never read.
+
+</td>
+<td width="33%" valign="top">
+
+**Encrypted history**
+
+AES-256-GCM with the key only in your Keychain. Secret-bearing clips are not written to disk by default.
+
+</td>
+<td width="33%" valign="top">
+
+**Checkable privacy**
+
+`codesign -d --entitlements - /Applications/ClipSense.app` shows no entitlements, so no network client. The app is not sandboxed. [Privacy](docs/PRIVACY.md)
+
+</td>
+</tr>
+</table>
 
 ## Limits
 
