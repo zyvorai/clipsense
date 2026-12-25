@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.1
+
+- Fix: ClipSense no longer freezes when you copy a very large clip.
+- Fix: Settings opens from the menu-bar popover.
+- Clearing the history asks you to confirm first.
+
 ## v0.3.0 - 2026-11-23
 
 Requires macOS 27 or later, Apple silicon.
