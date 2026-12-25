@@ -4,14 +4,14 @@ Requires macOS 27 or later on Apple silicon. ClipSense lives in the menu bar. Op
 
 ## 1. Download and verify
 
-Download [ClipSense-0.3.0.dmg](https://github.com/zyvorai/clipsense/releases/download/v0.3.0/ClipSense-0.3.0.dmg) and its `.sha256` file from the [release page](https://github.com/zyvorai/clipsense/releases/tag/v0.3.0). The DMG is Developer ID signed and notarized by Apple.
+Download [ClipSense-0.3.1.dmg](https://github.com/zyvorai/clipsense/releases/download/v0.3.1/ClipSense-0.3.1.dmg) and its `.sha256` file from the [release page](https://github.com/zyvorai/clipsense/releases/tag/v0.3.1). The DMG is Developer ID signed and notarized by Apple.
 
 ```
-shasum -a 256 -c ClipSense-0.3.0.dmg.sha256
-xcrun stapler validate ClipSense-0.3.0.dmg
+shasum -a 256 -c ClipSense-0.3.1.dmg.sha256
+xcrun stapler validate ClipSense-0.3.1.dmg
 ```
 
-SHA-256 of this release: `993df533103adb9deac6dd9d5d3b6a86a7107166b2729c67561b6c87fcd6fb14`.
+SHA-256 of this release: `459d48f513a023f0ea0b644b9f5496a4a245ce813a8a7fdb9b737413b17e0fe1`.
 
 ## 2. Install
 

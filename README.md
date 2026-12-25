@@ -1,52 +1,60 @@
 <div align="center">
 
-<img src="site/social/og.png" width="840" alt="Zyvor ClipSense: the clipboard that knows what you copied. The window shows invented sample data." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/social/clipsense-banner-dark.png">
+  <img src="docs/social/clipsense-banner-light.png" width="840" alt="ClipSense: the clipboard that knows what you copied.">
+</picture>
 
-# ClipSense
+[![Release](https://img.shields.io/github/v/release/zyvorai/clipsense?label=release&color=0071e3)](https://github.com/zyvorai/clipsense/releases)
+[![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
 
-### The clipboard that knows what you copied.
-
-Recognises stack traces, JSON, kubeconfigs, secrets and JWTs and redacts, pretty-prints or decodes them in one click. Encrypted history on your Mac, no network entitlement.
-
-<br />
-
-**[Download the 30-day trial](https://github.com/zyvorai/clipsense/releases/tag/v0.3.0)** &nbsp;·&nbsp; [Website](https://zyvorai.github.io/clipsense/) &nbsp;·&nbsp; [Docs](docs/INSTALL.md) &nbsp;·&nbsp; Trial keys: [sales@zyvor.dev](mailto:sales@zyvor.dev?subject=ClipSense%20trial%20key)
-
-`ClipSense-0.3.0.dmg` · macOS 27 or later · Apple silicon · Developer ID signed and notarized
+[Quickstart](#quickstart) &nbsp;·&nbsp; [Documentation](#documentation) &nbsp;·&nbsp; [Website](https://zyvorai.github.io/clipsense/)
 
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/ux/native-history-json-dark.png">
+  <img alt="The ClipSense History window with a JSON clip pretty-printed. Invented sample data." src="docs/ux/native-history-json-light.png" width="840">
+</picture>
 
-## Download (trial)
+*The real app window, rendered with invented sample data and fake secrets.*
 
-| | |
-| --- | --- |
-| **Get it** | [ClipSense 0.3.0](https://github.com/zyvorai/clipsense/releases/tag/v0.3.0): `ClipSense-0.3.0.dmg` (SHA-256 `993df533103adb9deac6dd9d5d3b6a86a7107166b2729c67561b6c87fcd6fb14`) |
-| **30-day trial key** | **sales@zyvor.dev**. Enter it under **Licence…**. You do not need a key to use the app. |
-| **Requirements** | macOS 27 or later, Apple silicon |
-| **Pricing** | INR 1,499 per Mac, one-time, incl. 18% GST in India and one year of updates (about US$15 excl. tax outside India). Teams of 5 or more Macs: INR 1,249 per Mac (about US$13 excl. tax), minimum 5 Macs (INR 6,245, about US$63), by invoice. Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking; international cards work (charged in rupees). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. Custom pricing: contact sales@zyvor.dev. Buy: [zyvor.dev/buy](https://zyvor.dev/buy#clipsense) (30-day trial first). |
+## Quickstart
 
-## See it
+You need macOS 27 or later on Apple silicon. The app works without a key.
 
-*Real app windows rendered with invented sample data and fake secrets. Not captures of anyone's clipboard.*
+```bash
+brew install --cask zyvorai/tap/clipsense
+```
 
-| History | Menu bar |
-| --- | --- |
-| <img src="docs/ux/native-history-json-dark.png" alt="History, dark, sample data" width="520" /> | <img src="docs/ux/native-popover-json-light.png" alt="Popover, light, sample data" width="260" /> |
+Or download the DMG and its `.sha256` file from the [latest release](https://github.com/zyvorai/clipsense/releases/latest), check it, and drag **ClipSense** to Applications. The DMG is Developer ID signed and notarized by Apple. Full steps: [Install](docs/INSTALL.md).
 
-## What it does
+For a 30-day trial key, write to [sales@zyvor.dev](mailto:sales@zyvor.dev?subject=ClipSense%20trial%20key) and enter it under **Licence…**.
 
-- **Recognises** stack traces, JSON, kubeconfigs, secrets and JWTs, plus tracking links, Base64, Unix timestamps, terminal colour codes, CSV/TSV tables, e-mail and IP addresses, percent-encoded text and colour values.
-- **Acts**: redact, pretty-print or minify, decode JWT, Base64 and %XX, clean tracking links, convert times and colours, strip terminal colours, turn CSV into a Markdown table, mask e-mails and IPs, open a kubeconfig context in Terminal on a private copy. **Undo** restores the original; History keeps it too. Two opt-in settings tidy a clip as you copy it.
-- **Skips concealed clips** from password managers; never reads them.
-- **Encrypted history**: AES-256-GCM, key only in your Keychain; secret-bearing clips are not written to disk by default.
-- **Checkable privacy**: `codesign -d --entitlements - /Applications/ClipSense.app` shows no entitlements (no network). It is not sandboxed. See [docs/PRIVACY.md](docs/PRIVACY.md).
+## What you get
+
+| Feature | What it does |
+|---|---|
+| **Recognition** | Stack traces, JSON, kubeconfigs, secrets and JWTs, plus tracking links, Base64, Unix timestamps, terminal colour codes, CSV/TSV tables, e-mail and IP addresses, percent-encoded text and colour values. |
+| **Actions** | Redact, pretty-print or minify, decode JWT, Base64 and %XX, clean tracking links, convert times and colours, strip terminal colours, turn CSV into a Markdown table, mask e-mails and IPs, open a kubeconfig context in Terminal on a private copy. |
+| **Undo** | Restores the original clip, and History keeps it too. |
+| **Concealed clips** | Clips marked concealed by password managers are skipped, never read. |
+| **Encrypted history** | AES-256-GCM with the key only in your Keychain. Secret-bearing clips are not written to disk by default. |
+| **Checkable privacy** | `codesign -d --entitlements - /Applications/ClipSense.app` shows no entitlements, so no network client. The app is not sandboxed. [Privacy](docs/PRIVACY.md) |
 
 ## Limits
 
-- macOS may show "Allow paste from other apps" when ClipSense first reads the pasteboard; if denied, it stops reading.
+- macOS may show "Allow paste from other apps" when ClipSense first reads the pasteboard. If you deny it, ClipSense stops reading.
 - Early release: beyond its automated self-tests, the interactive click-through, the pasteboard prompt, VoiceOver and a clean-Mac install have not been tested by us.
+
+## Documentation
+
+| Topic | Pages |
+|---|---|
+| Install and uninstall | [Install](docs/INSTALL.md) |
+| Privacy | [Privacy](docs/PRIVACY.md) · [Security](SECURITY.md) |
+| Licence, pricing and trial | [Licensing](docs/LICENSING.md) |
+| Questions and changes | [FAQ](docs/FAQ.md) · [Changelog](CHANGELOG.md) |
 
 ## Trial and licence
 
