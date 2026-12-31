@@ -18,6 +18,8 @@
 
 *The real app window, rendered with invented sample data and fake secrets.*
 
+> **Mac App Store:** *Zyvor ClipSense* has been submitted to Apple and is awaiting review, so it is not available there yet. The store edition has its own [privacy policy](https://zyvorai.github.io/clipsense/privacy.html).
+
 ## Quickstart
 
 You need macOS 27 or later on Apple silicon. The app works without a key.
