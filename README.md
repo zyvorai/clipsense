@@ -83,6 +83,15 @@ AES-256-GCM with the key only in your Keychain. Secret-bearing clips are not wri
 </tr>
 </table>
 
+## Coming in the next version
+
+These are not released yet: they are not in the current download or in the Mac App Store submission that is awaiting review.
+
+- **Pinned clips in the menu.** Pinned clips get their own list in the menu bar, with Option-Command-1 to 5 to copy them.
+- **History filters.** Show only pinned clips, or only clips copied from one app.
+- **Copy as.** Copy a clip trimmed, on a single line, shell-quoted, as a JSON string, as Base64 or as a Markdown code block. Not offered for clips that contain secrets.
+- **Timed pause.** Pause for 5, 15 or 60 minutes. ClipSense resumes by itself, and what you copied during the pause is not read.
+
 ## Limits
 
 - macOS may show "Allow paste from other apps" when ClipSense first reads the pasteboard. If you deny it, ClipSense stops reading.
